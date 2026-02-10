@@ -9,7 +9,7 @@ seaborn==0.12.2
 plotly==5.15.0
 
 # Interface web e mapas
-streamlit==1.24.0
+streamlit==1.37.0
 folium==0.14.0
 streamlit-folium==0.11.0
 
